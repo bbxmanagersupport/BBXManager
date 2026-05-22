@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/catalogFragment"  android:title="@string/nav_catalog"     android:icon="@drawable/ic_nav_catalog"/>
+    <item android:id="@+id/myPartsFragment"  android:title="@string/nav_collection"  android:icon="@drawable/ic_nav_collection"/>
+    <item android:id="@+id/builderFragment"  android:title="@string/nav_combo"       android:icon="@drawable/ic_nav_builder"/>
+    <item android:id="@+id/deckFragment"     android:title="@string/nav_deck"        android:icon="@drawable/ic_nav_deck"/>
+    <item android:id="@+id/settingsFragment" android:title="@string/nav_settings"    android:icon="@drawable/ic_nav_settings"/>
+</menu>

@@ -1,0 +1,89 @@
+<navigation
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/nav_graph"
+app:startDestination="@id/catalogFragment" >
+<fragment
+    android:id="@+id/catalogFragment"
+    android:name="com.beybladeX.app.ui.catalog.CatalogFragment"
+    android:label="Catalogo"
+    tools:layout="@layout/fragment_catalog" >
+
+    <action
+        android:id="@+id/action_catalog_to_detail"
+        app:destination="@id/partDetailFragment" />
+
+</fragment>
+<fragment
+    android:id="@+id/partDetailFragment"
+    android:name="com.beybladeX.app.ui.catalog.PartDetailFragment"
+    android:label="Dettaglio pezzo"
+    tools:layout="@layout/fragment_part_detail" >
+
+    <argument
+        android:name="partId"
+        app:argType="string" />
+
+</fragment>
+<fragment
+    android:id="@+id/myPartsFragment"
+    android:name="com.beybladeX.app.ui.myparts.MyPartsFragment"
+    android:label="I miei pezzi"
+    tools:layout="@layout/fragment_my_parts" >
+
+    <action
+        android:id="@+id/action_myparts_to_part_detail"
+        app:destination="@id/partDetailFragment" />
+
+</fragment>
+<fragment
+    android:id="@+id/builderFragment"
+    android:name="com.beybladeX.app.ui.builder.BuilderFragment"
+    android:label="Combo"
+    tools:layout="@layout/fragment_builder" >
+
+    <action
+        android:id="@+id/action_builder_to_bey_detail"
+        app:destination="@id/beyDetailFragment" />
+
+</fragment>
+<fragment
+    android:id="@+id/settingsFragment"
+    android:name="com.beybladeX.app.ui.settings.SettingsFragment"
+    android:label="Opzioni"
+    tools:layout="@layout/fragment_settings" />
+<fragment
+    android:id="@+id/deckFragment"
+    android:name="com.beybladeX.app.ui.deck.DeckFragment"
+    android:label="@string/nav_deck"
+    tools:layout="@layout/fragment_deck" >
+
+    <action
+        android:id="@+id/action_deck_to_deck_detail"
+        app:destination="@id/deckDetailFragment" />
+
+</fragment>
+<fragment
+    android:id="@+id/deckDetailFragment"
+    android:name="com.beybladeX.app.ui.deck.DeckDetailFragment"
+    android:label="@string/deck_section"
+    tools:layout="@layout/fragment_deck_detail" >
+
+    <argument
+        android:name="deckId"
+        app:argType="long" />
+
+</fragment>
+<fragment
+    android:id="@+id/beyDetailFragment"
+    android:name="com.beybladeX.app.ui.builder.BeyDetailFragment"
+    android:label="Dettaglio combo"
+    tools:layout="@layout/fragment_bey_detail" >
+
+    <argument
+        android:name="beyId"
+        app:argType="long" />
+
+</fragment>
+</navigation>

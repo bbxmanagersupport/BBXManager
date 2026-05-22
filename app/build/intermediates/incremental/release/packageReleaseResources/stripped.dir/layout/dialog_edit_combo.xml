@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="4dp">
+
+    <!-- Combo name -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/combo_name_input_layout"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:hint="@string/combo_name_hint">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/combo_name_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text|textCapWords"
+            android:imeOptions="actionNext"
+            android:singleLine="true" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Blade -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Blade"
+        android:textStyle="bold"
+        android:textColor="@color/blade_color"
+        android:layout_marginBottom="4dp" />
+    <Spinner
+        android:id="@+id/blade_spinner"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- CX Section: Lock Chip + Over Blade + Assist Blade (shown for Main Blade / Metal Blade) -->
+    <LinearLayout
+        android:id="@+id/cx_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lock Chip"
+            android:textStyle="bold"
+            android:textColor="@color/lock_color"
+            android:layout_marginBottom="4dp" />
+        <Spinner
+            android:id="@+id/lock_chip_spinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Over Blade: only for Metal Blade -->
+        <LinearLayout
+            android:id="@+id/over_blade_section"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Over Blade"
+                android:textStyle="bold"
+                android:textColor="@color/blade_color"
+                android:layout_marginBottom="4dp" />
+            <Spinner
+                android:id="@+id/over_blade_spinner"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Assist Blade"
+            android:textStyle="bold"
+            android:textColor="@color/blade_color"
+            android:layout_marginBottom="4dp" />
+        <Spinner
+            android:id="@+id/assist_blade_spinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp" />
+    </LinearLayout>
+
+    <!-- Ratchet (hidden for Ratchet-Integrated-Blade) -->
+    <LinearLayout
+        android:id="@+id/ratchet_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ratchet"
+            android:textStyle="bold"
+            android:textColor="@color/ratchet_color"
+            android:layout_marginBottom="4dp" />
+        <Spinner
+            android:id="@+id/ratchet_spinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp" />
+    </LinearLayout>
+
+    <!-- Bit (hidden for Ratchet-Integrated-Bit) -->
+    <LinearLayout
+        android:id="@+id/bit_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bit"
+            android:textStyle="bold"
+            android:textColor="@color/bit_color"
+            android:layout_marginBottom="4dp" />
+        <Spinner
+            android:id="@+id/bit_spinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="8dp" />
+    </LinearLayout>
+
+    <!-- Live stats card -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/dialog_stats_card"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="4dp"
+        android:visibility="gone"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="2dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/combo_stats_title"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView android:id="@+id/d_combo_attack" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/stat_attack"/>
+            <ProgressBar android:id="@+id/d_bar_attack" style="@style/Widget.AppCompat.ProgressBar.Horizontal" android:layout_width="match_parent" android:layout_height="8dp" android:max="100" android:progressTint="@color/stat_attack" android:layout_marginBottom="6dp"/>
+
+            <TextView android:id="@+id/d_combo_defense" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/stat_defense"/>
+            <ProgressBar android:id="@+id/d_bar_defense" style="@style/Widget.AppCompat.ProgressBar.Horizontal" android:layout_width="match_parent" android:layout_height="8dp" android:max="100" android:progressTint="@color/stat_defense" android:layout_marginBottom="6dp"/>
+
+            <TextView android:id="@+id/d_combo_stamina" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/stat_stamina"/>
+            <ProgressBar android:id="@+id/d_bar_stamina" style="@style/Widget.AppCompat.ProgressBar.Horizontal" android:layout_width="match_parent" android:layout_height="8dp" android:max="100" android:progressTint="@color/stat_stamina" android:layout_marginBottom="6dp"/>
+
+            <TextView android:id="@+id/d_combo_balance" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <ProgressBar android:id="@+id/d_bar_balance" style="@style/Widget.AppCompat.ProgressBar.Horizontal" android:layout_width="match_parent" android:layout_height="8dp" android:max="100" android:layout_marginBottom="6dp"/>
+
+            <TextView android:id="@+id/d_combo_burst" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <ProgressBar android:id="@+id/d_bar_burst" style="@style/Widget.AppCompat.ProgressBar.Horizontal" android:layout_width="match_parent" android:layout_height="8dp" android:max="100" android:layout_marginBottom="6dp"/>
+
+            <TextView android:id="@+id/d_combo_weight" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="12sp" android:alpha="0.7" android:layout_marginTop="2dp"/>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>
+
+</ScrollView>

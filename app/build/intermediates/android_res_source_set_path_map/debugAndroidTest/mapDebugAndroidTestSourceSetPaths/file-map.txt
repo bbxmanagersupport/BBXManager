@@ -1,0 +1,6 @@
+com.beybladeX.app.test.app-androidTest-0 C:\Users\nicol\Projects\BeybladeX\app\build\generated\res\resValues\androidTest\debug
+com.beybladeX.app.test.app-updated_navigation_xml-1 C:\Users\nicol\Projects\BeybladeX\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.beybladeX.app.test.app-mergeDebugAndroidTestResources-2 C:\Users\nicol\Projects\BeybladeX\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.beybladeX.app.test.app-mergeDebugAndroidTestResources-3 C:\Users\nicol\Projects\BeybladeX\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.beybladeX.app.test.app-debugAndroidTest-4 C:\Users\nicol\Projects\BeybladeX\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+gradleHome-0 C:\Users\nicol\.gradle

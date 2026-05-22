@@ -1,0 +1,9 @@
+com.beybladeX.app-pngs-0 C:\Users\nicol\Projects\BeybladeX\app\build\generated\res\pngs\release
+com.beybladeX.app-resValues-1 C:\Users\nicol\Projects\BeybladeX\app\build\generated\res\resValues\release
+com.beybladeX.app-updated_navigation_xml-2 C:\Users\nicol\Projects\BeybladeX\app\build\generated\updated_navigation_xml\release
+com.beybladeX.app-packageReleaseResources-3 C:\Users\nicol\Projects\BeybladeX\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.beybladeX.app-packageReleaseResources-4 C:\Users\nicol\Projects\BeybladeX\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.beybladeX.app-release-5 C:\Users\nicol\Projects\BeybladeX\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.beybladeX.app-main-6 C:\Users\nicol\Projects\BeybladeX\app\src\main\res
+com.beybladeX.app-release-7 C:\Users\nicol\Projects\BeybladeX\app\src\release\res
+gradleHome-0 C:\Users\nicol\.gradle

@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/item_part_card.xml",
+        "source": "com.beybladeX.app-main-52:/layout/item_part_card.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/item_saved_bey.xml",
+        "source": "com.beybladeX.app-main-52:/layout/item_saved_bey.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/fragment_builder.xml",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_builder.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/fragment_catalog.xml",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_catalog.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/dialog_save_combo.xml",
+        "source": "com.beybladeX.app-main-52:/layout/dialog_save_combo.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/fragment_my_parts.xml",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_my_parts.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/activity_main.xml",
+        "source": "com.beybladeX.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/fragment_bey_detail.xml",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_bey_detail.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/include_combo_stats.xml",
+        "source": "com.beybladeX.app-main-52:/layout/include_combo_stats.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/dialog_edit_combo.xml",
+        "source": "com.beybladeX.app-main-52:/layout/dialog_edit_combo.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/item_owned_part.xml",
+        "source": "com.beybladeX.app-main-52:/layout/item_owned_part.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/fragment_deck_detail.xml",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_deck_detail.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/fragment_part_detail.xml",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_part_detail.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/fragment_settings.xml",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/dialog_create_deck.xml",
+        "source": "com.beybladeX.app-main-52:/layout/dialog_create_deck.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/item_deck_card.xml",
+        "source": "com.beybladeX.app-main-52:/layout/item_deck_card.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-mergeReleaseResources-50:/layout/fragment_deck.xml",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_deck.xml"
+    }
+]

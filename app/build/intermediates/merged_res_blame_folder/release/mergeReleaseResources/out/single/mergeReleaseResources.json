@@ -1,0 +1,238 @@
+[
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-xxhdpi_bbx_manager_round.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-xxhdpi/bbx_manager_round.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-xxhdpi_bbx_manager.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-xxhdpi/bbx_manager.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/color_bottom_nav_item_color.xml.flat",
+        "source": "com.beybladeX.app-main-52:/color/bottom_nav_item_color.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_fragment_part_detail.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_part_detail.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-mdpi_bbx_manager.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-mdpi/bbx_manager.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-mdpi_bbx_manager_round.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-mdpi/bbx_manager_round.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-xhdpi_bbx_manager_foreground.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-xhdpi/bbx_manager_foreground.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_fragment_my_parts.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_my_parts.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-xhdpi_bbx_manager.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-xhdpi/bbx_manager.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-anydpi-v26_bbx_manager.xml.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-anydpi-v26/bbx_manager.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-xxxhdpi_bbx_manager_foreground.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-xxxhdpi/bbx_manager_foreground.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_spin_badge.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/spin_badge.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_fragment_catalog.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_catalog.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_item_owned_part.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/item_owned_part.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_ic_nav_collection.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/ic_nav_collection.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-mdpi_bbx_manager_foreground.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-mdpi/bbx_manager_foreground.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_quantity_badge.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/quantity_badge.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_ic_delete.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_gradient_lock.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/gradient_lock.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_item_part_card.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/item_part_card.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.beybladeX.app-main-52:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_ic_nav_deck.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/ic_nav_deck.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_fragment_builder.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_builder.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_dialog_create_deck.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/dialog_create_deck.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_dialog_edit_combo.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/dialog_edit_combo.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_gradient_bit.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/gradient_bit.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_fragment_settings.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-hdpi_bbx_manager.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-hdpi/bbx_manager.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-xxxhdpi_bbx_manager_round.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-xxxhdpi/bbx_manager_round.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_bbx_manager_background.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/bbx_manager_background.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_fragment_bey_detail.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_bey_detail.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-anydpi-v26_bbx_manager_round.xml.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-anydpi-v26/bbx_manager_round.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_activity_main.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_ic_nav_catalog.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/ic_nav_catalog.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_gradient_toolbar.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/gradient_toolbar.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable-it_ic_no_image.png.flat",
+        "source": "com.beybladeX.app-main-52:/drawable-it/ic_no_image.png"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-xxhdpi_bbx_manager_foreground.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-xxhdpi/bbx_manager_foreground.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_ic_edit.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_ic_nav_info.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/ic_nav_info.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_item_deck_card.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/item_deck_card.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_item_saved_bey.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/item_saved_bey.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_fragment_deck.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_deck.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-hdpi_bbx_manager_round.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-hdpi/bbx_manager_round.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_ic_nav_settings.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/ic_nav_settings.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_gradient_ratchet.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/gradient_ratchet.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_ic_no_image.png.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/ic_no_image.png"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable-en_ic_no_image.png.flat",
+        "source": "com.beybladeX.app-main-52:/drawable-en/ic_no_image.png"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-hdpi_bbx_manager_foreground.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-hdpi/bbx_manager_foreground.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_include_combo_stats.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/include_combo_stats.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_gradient_blade.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/gradient_blade.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_dialog_save_combo.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/dialog_save_combo.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/drawable_ic_nav_builder.xml.flat",
+        "source": "com.beybladeX.app-main-52:/drawable/ic_nav_builder.xml"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-xhdpi_bbx_manager_round.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-xhdpi/bbx_manager_round.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/mipmap-xxxhdpi_bbx_manager.webp.flat",
+        "source": "com.beybladeX.app-main-52:/mipmap-xxxhdpi/bbx_manager.webp"
+    },
+    {
+        "merged": "com.beybladeX.app-release-51:/layout_fragment_deck_detail.xml.flat",
+        "source": "com.beybladeX.app-main-52:/layout/fragment_deck_detail.xml"
+    }
+]

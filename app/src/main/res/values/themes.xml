@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BeybladeX" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary: electric blue -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_dark</item>
+        <item name="colorOnPrimaryContainer">#B3D4FF</item>
+        <!-- Secondary: yellow accent -->
+        <item name="colorSecondary">@color/accent_gold</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="colorSecondaryContainer">#3D2E00</item>
+        <item name="colorOnSecondaryContainer">@color/accent_gold</item>
+        <!-- Surfaces (colors adapt via values-night/) -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceVariant">@color/surface_elevated</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <!-- Bottom nav and system bars -->
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <!-- Bottom nav: active indicator covers icon + label, semi-transparent gold -->
+        <item name="bottomNavigationStyle">@style/Widget.BeybladeX.BottomNavigationView</item>
+    </style>
+
+    <style name="Widget.BeybladeX.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemActiveIndicatorStyle">@style/Widget.BeybladeX.BottomNav.ActiveIndicator</item>
+    </style>
+
+    <!-- Tall indicator so it covers both icon and label in labeled mode -->
+    <style name="Widget.BeybladeX.BottomNav.ActiveIndicator"
+        parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:minHeight">58dp</item>
+        <item name="android:maxHeight">58dp</item>
+        <item name="android:color">#33FFD600</item>
+    </style>
+
+    <!-- BBX Manager header title style -->
+    <style name="TextAppearance.BeybladeX.Title" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.10</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+</resources>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_gold">#FFD600</color>
+    <color name="background">#EEF2F8</color>
+    <color name="bit_color">#00897B</color>
+    <color name="blade_color">#448AFF</color>
+    <color name="lock_color">#F9A825</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_surface_variant">#3D5A73</color>
+    <color name="owned_color">#00C853</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0A2464</color>
+    <color name="ratchet_color">#00ACC1</color>
+    <color name="stat_attack">#E53935</color>
+    <color name="stat_defense">#1E88E5</color>
+    <color name="stat_stamina">#43A047</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_elevated">#DDE6F4</color>
+    <string name="app_name">BBX Manager</string>
+    <string name="backup_confirm_msg">Tutti i pezzi e le combo attuali saranno sostituiti con quelli del file. Non si può annullare.</string>
+    <string name="backup_confirm_ok">Sostituisci</string>
+    <string name="backup_confirm_title">Sei sicuro?</string>
+    <string name="backup_error">Errore: %s</string>
+    <string name="backup_export">Esporta backup</string>
+    <string name="backup_export_btn">Esporta</string>
+    <string name="backup_export_desc">Salva pezzi e combo in un file .json</string>
+    <string name="backup_import">Importa backup</string>
+    <string name="backup_import_btn">Importa</string>
+    <string name="backup_import_desc">Ripristina da un file .json — sovrascrive i dati attuali</string>
+    <string name="backup_section">BACKUP</string>
+    <string name="backup_success_export">Backup salvato — %d elementi</string>
+    <string name="backup_success_import">Ripristino riuscito — %1$d pezzi, %2$d combo</string>
+    <string name="btn_cancel">Annulla</string>
+    <string name="btn_delete">Elimina</string>
+    <string name="btn_save">Salva</string>
+    <string name="btn_save_combo">Salva Combo</string>
+    <string name="btn_update_combo">Aggiorna "%s"</string>
+    <string name="catalog_count_all">%d parti</string>
+    <string name="catalog_count_type">%1$d %2$s</string>
+    <string name="catalog_empty">Nessun pezzo trovato</string>
+    <string name="catalog_loading">Sto scaricando i dati dal wiki, ci vuole un attimo\u2026</string>
+    <string name="catalog_refresh">Aggiorna</string>
+    <string name="catalog_retry">Riprova</string>
+    <string name="catalog_updating">Aggiornamento in corso\u2026</string>
+    <string name="chip_all">Tutti</string>
+    <string name="collection_empty">Non hai ancora niente qui.\nVai nel catalogo e segna i pezzi che possiedi!</string>
+    <string name="collection_owned_of">%1$d / %2$d pezzi unici</string>
+    <string name="combo_attack">Attacco: %d</string>
+    <string name="combo_builder_title">Assembla il tuo Beyblade X</string>
+    <string name="combo_burst">Burst Resistance: %d</string>
+    <string name="combo_dash_none">Dash: —</string>
+    <string name="combo_dash_val">Dash: %d</string>
+    <string name="combo_defense">Difesa: %d</string>
+    <string name="combo_name_empty">Dai un nome alla combo</string>
+    <string name="combo_name_hint">Nome combo</string>
+    <string name="combo_stamina">Stamina: %d</string>
+    <string name="combo_stats_title">Stats combo</string>
+    <string name="combo_weight">Peso totale: %1$.1fg</string>
+    <string name="confirm_delete_msg">Vuoi eliminare "%s"?</string>
+    <string name="confirm_delete_title">Conferma eliminazione</string>
+    <string name="confirm_zero_qty_msg">"%s" ha quantità 1. Rimuovendo, verrà eliminato dalla collezione. Confermi?</string>
+    <string name="deck_combo1_label">① Primo Beyblade</string>
+    <string name="deck_combo2_label">② Secondo Beyblade</string>
+    <string name="deck_combo3_label">③ Terzo Beyblade</string>
+    <string name="deck_create_btn">+ Nuovo Deck</string>
+    <string name="deck_create_title">Crea Deck</string>
+    <string name="deck_detail_combo1">① %s</string>
+    <string name="deck_detail_combo2">② %s</string>
+    <string name="deck_detail_combo3">③ %s</string>
+    <string name="deck_edit_title">Modifica Deck</string>
+    <string name="deck_empty">Nessun deck creato</string>
+    <string name="deck_name_empty">Dai un nome al deck</string>
+    <string name="deck_name_hint">Nome del deck</string>
+    <string name="deck_need_more">Ti servono almeno 3 combo salvate per creare un deck</string>
+    <string name="deck_section">I miei Deck</string>
+    <string name="deck_total_stats">Statistiche totali deck</string>
+    <string name="deck_validation_conflict">Componente già usato: %s</string>
+    <string name="deck_validation_same">Scegli 3 combo diverse</string>
+    <string name="dialog_save_title">Salva Combo</string>
+    <string name="edit_combo_dialog_title">Modifica Combo</string>
+    <string name="edit_mode_banner">✏️ Stai modificando: %s</string>
+    <string name="info_about_desc">Crediti e licenze</string>
+    <string name="info_about_title">Informazioni sull\u2019app</string>
+    <string name="info_dialog_msg">BBX Manager è un\u2019app non ufficiale sviluppata da fan, non affiliata né approvata da Takara Tomy o Hasbro.\n\nBeyblade X, i nomi dei componenti e tutte le immagini dei prodotti sono marchi registrati e proprietà di Takara Tomy Co., Ltd. e/o Hasbro, Inc.\n\nI dati del catalogo (nomi, statistiche e immagini) sono recuperati dalla wiki della community beyblade.fandom.com tramite le sue API pubbliche. BBX Manager non ospita né distribuisce tali contenuti.</string>
+    <string name="info_dialog_title">Informazioni</string>
+    <string name="info_section">INFO</string>
+    <string name="my_beys_title">I miei Beyblade</string>
+    <string name="nav_catalog">Catalogo</string>
+    <string name="nav_collection">Collezione</string>
+    <string name="nav_combo">Combo</string>
+    <string name="nav_deck">Deck</string>
+    <string name="nav_settings">Opzioni</string>
+    <string name="no_new_parts">Nessun nuovo componente disponibile</string>
+    <string name="release_date_jp">🗓 Uscita JP: %s</string>
+    <string name="search_hint">Cerca un pezzo\u2026</string>
+    <string name="settings_dark_mode">Modalità scura</string>
+    <string name="settings_dark_mode_desc">Meno luce, più focus — ideale di notte</string>
+    <string name="settings_force_refresh">Aggiornamento forzato</string>
+    <string name="settings_force_refresh_btn">Aggiorna</string>
+    <string name="settings_force_refresh_desc">Ignora la cache e riscarica l\'intero catalogo</string>
+    <string name="settings_force_refresh_done">Catalogo aggiornato</string>
+    <string name="settings_force_refresh_loading">Aggiornamento in corso…</string>
+    <string name="settings_lang_en">\uD83C\uDDEC\uD83C\uDDE7 English</string>
+    <string name="settings_lang_it">\uD83C\uDDEE\uD83C\uDDF9 Italiano</string>
+    <string name="settings_section_appearance">ASPETTO</string>
+    <string name="settings_section_catalog">CATALOGO</string>
+    <string name="settings_section_language">LINGUA</string>
+    <string name="settings_title">Opzioni</string>
+    <string name="stat_attack_fmt">ATK: %d</string>
+    <string name="stat_attack_val">Attacco: %d/100</string>
+    <string name="stat_balance_fmt">DASH: %d</string>
+    <string name="stat_balance_none">DASH: —</string>
+    <string name="stat_burst_fmt">BR: %d</string>
+    <string name="stat_burst_val">Burst Resistance: %d/100</string>
+    <string name="stat_dash_val">Dash: %d/100</string>
+    <string name="stat_defense_fmt">DEF: %d</string>
+    <string name="stat_defense_val">Difesa: %d/100</string>
+    <string name="stat_stamina_fmt">STA: %d</string>
+    <string name="stat_stamina_val">Stamina: %d/100</string>
+    <string name="stat_weight">Peso: %1$.1fg</string>
+    <string name="stat_weight_fmt">Peso: %.1f g</string>
+    <string name="tab_all_lines">Tutte</string>
+    <style name="TextAppearance.BeybladeX.Title" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.10</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+    <style name="Theme.BeybladeX" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_dark</item>
+        <item name="colorOnPrimaryContainer">#B3D4FF</item>
+        
+        <item name="colorSecondary">@color/accent_gold</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="colorSecondaryContainer">#3D2E00</item>
+        <item name="colorOnSecondaryContainer">@color/accent_gold</item>
+        
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceVariant">@color/surface_elevated</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:statusBarColor">@color/background</item>
+        
+        <item name="bottomNavigationStyle">@style/Widget.BeybladeX.BottomNavigationView</item>
+    </style>
+    <style name="Widget.BeybladeX.BottomNav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:minHeight">58dp</item>
+        <item name="android:maxHeight">58dp</item>
+        <item name="android:color">#33FFD600</item>
+    </style>
+    <style name="Widget.BeybladeX.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemActiveIndicatorStyle">@style/Widget.BeybladeX.BottomNav.ActiveIndicator</item>
+    </style>
+</resources>
