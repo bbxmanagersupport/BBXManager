@@ -222,7 +222,7 @@ class BeyBrewScraper {
         return@withContext try {
             // Outer wrapper: { "masterData": "<escaped-json-string>" }
             val outerObj = JsonParser.parseString(rawBody).asJsonObject
-            val innerJsonStr = outerObj.get("masterData")?.asString
+            val innerJsonStr = outerObj["masterData"]?.asString
                 ?: return@withContext BrewData(bits = bits, ratchets = emptyMap(), blades = emptyMap(), ratchetParts = emptyList())
             val data = JsonParser.parseString(innerJsonStr)
                 .asJsonObject
@@ -249,13 +249,13 @@ class BeyBrewScraper {
 
             BrewData(
                 bits         = bits,
-                blades       = bladeParts.associate      { norm(it.enName) to it.stats },
-                ratchets     = ratchetParts.associate    { norm(it.enName) to it.stats },
+                blades       = bladeParts.associateBy({ norm(it.enName) }) { it.stats },
+                ratchets     = ratchetParts.associateBy({ norm(it.enName) }) { it.stats },
                 ratchetParts = ratchetParts,
-                mainBlades   = mainBladeParts.associate  { norm(it.enName) to it.stats },
-                overBlades   = overBladeParts.associate  { norm(it.enName) to it.stats },
-                metalBlades  = metalBladeParts.associate { norm(it.enName) to it.stats },
-                assistBlades = assistBladeParts.associate{ norm(it.enName) to it.stats },
+                mainBlades   = mainBladeParts.associateBy({ norm(it.enName) }) { it.stats },
+                overBlades   = overBladeParts.associateBy({ norm(it.enName) }) { it.stats },
+                metalBlades  = metalBladeParts.associateBy({ norm(it.enName) }) { it.stats },
+                assistBlades = assistBladeParts.associateBy({ norm(it.enName) }) { it.stats },
             )
         } catch (e: Exception) {
             Log.e(TAG, "BeyBrew parse error: ${e.message} — using static bit stats")
@@ -274,23 +274,23 @@ class BeyBrewScraper {
             try {
                 val obj = elem.asJsonObject
 
-                if (obj.get("invalid")?.takeIf { !it.isJsonNull }?.asBoolean == true)     continue
-                if (obj.get("dummy_parts")?.takeIf { !it.isJsonNull }?.asBoolean == true) continue
+                if (obj["invalid"]?.takeIf { !it.isJsonNull }?.asBoolean == true)     continue
+                if (obj["dummy_parts"]?.takeIf { !it.isJsonNull }?.asBoolean == true) continue
 
-                val enName = obj.get("en_name")?.takeIf { !it.isJsonNull }?.asString?.trim() ?: continue
-                if (enName.isBlank() || enName == "■")          continue
+                val enName = obj["en_name"]?.takeIf { !it.isJsonNull }?.asString?.trim() ?: continue
+                if (enName.isBlank() || (enName == "■"))          continue
 
-                val groupId = obj.get("group_id")?.takeIf { !it.isJsonNull }?.asString?.trim()
-                    ?.takeIf { it.isNotBlank() && it != "■" }
+                val groupId = obj["group_id"]?.takeIf { !it.isJsonNull }?.asString?.trim()
+                    ?.takeIf { (it.isNotBlank() && it != "■") }
                     ?: enName
 
                 val ds = obj.getAsJsonObject("defaultStatus") ?: continue
                 val stats = BrewStats(
-                    attack  = ds.get("attack")?.let  { runCatching { it.asDouble.toInt() }.getOrDefault(0) } ?: 0,
-                    defense = ds.get("defense")?.let { runCatching { it.asDouble.toInt() }.getOrDefault(0) } ?: 0,
-                    stamina = ds.get("stamina")?.let { runCatching { it.asDouble.toInt() }.getOrDefault(0) } ?: 0,
-                    dash    = ds.get("dash")?.let    { runCatching { it.asDouble.toInt() }.getOrDefault(0) } ?: 0,
-                    burst   = ds.get("burst")?.let   { runCatching { it.asDouble.toInt() }.getOrDefault(0) } ?: 0,
+                    attack  = ds["attack"]?.let  { runCatching { it.asDouble.toInt() }.getOrDefault(0) } ?: 0,
+                    defense = ds["defense"]?.let { runCatching { it.asDouble.toInt() }.getOrDefault(0) } ?: 0,
+                    stamina = ds["stamina"]?.let { runCatching { it.asDouble.toInt() }.getOrDefault(0) } ?: 0,
+                    dash    = ds["dash"]?.let    { runCatching { it.asDouble.toInt() }.getOrDefault(0) } ?: 0,
+                    burst   = ds["burst"]?.let   { runCatching { it.asDouble.toInt() }.getOrDefault(0) } ?: 0,
                 )
                 // Skip entries where all stats are 0 (incomplete/placeholder data)
                 if (stats.attack == 0 && stats.defense == 0 && stats.stamina == 0) continue
@@ -302,9 +302,9 @@ class BeyBrewScraper {
                     ?.mapNotNull { it?.takeIf { e -> !e.isJsonNull }?.asString }
                     ?: emptyList()
 
-                val partType = obj.get("type")?.takeIf { !it.isJsonNull }?.asString ?: ""
+                val partType = obj["type"]?.takeIf { !it.isJsonNull }?.asString ?: ""
 
-                val rotation = ds.get("rotation")?.takeIf { !it.isJsonNull }?.asString
+                val rotation = ds["rotation"]?.takeIf { !it.isJsonNull }?.asString
                 val spin = if (rotation == "left") SpinDirection.LEFT else SpinDirection.RIGHT
 
                 result.add(BrewPart(enName, groupId, partType, stats, tags, spin))
